@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Healthcare Support</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Healthcare Support System</h1>
+  <p>We are here to help patients and volunteers</p>
+
+  <form id="form">
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <input type="tel" placeholder="Phone Number" required>
+
+    <select>
+      <option>Patient</option>
+      <option>Volunteer</option>
+    </select>
+
+    <textarea placeholder="Describe your issue..." required></textarea>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <p id="response"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
